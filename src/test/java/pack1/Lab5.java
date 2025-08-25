@@ -20,7 +20,7 @@ public class Lab5 {
 
         System.out.println("Title is : " + driver.getTitle());
 
-        // Part 1: Navigate to Register page
+        
         driver.findElement(By.linkText("My Account")).click();
         driver.findElement(By.linkText("Register")).click();
 
@@ -28,32 +28,26 @@ public class Lab5 {
         WebElement heading = driver.findElement(By.xpath("//h1[text()='Register Account']"));
         String actualHeading = heading.getText();
         System.out.println("Heading verified: " + actualHeading);
-
-        // Part 2: Personal Details
         driver.findElement(By.id("input-firstname")).sendKeys("NayeemTest");
         driver.findElement(By.id("input-lastname")).sendKeys("Laheji");
         driver.findElement(By.id("input-email")).sendKeys("nayeemtest@example.com");
         driver.findElement(By.id("input-telephone")).sendKeys("9876543210");
 
-        // Part 3: Password
         driver.findElement(By.id("input-password")).sendKeys("Test@1234");
         driver.findElement(By.id("input-confirm")).sendKeys("Test@1234");
 
-        // Part 4: Newsletter & Privacy Policy
+        
         driver.findElement(By.xpath("//input[@name='newsletter' and @value='1']")).click();
         driver.findElement(By.name("agree")).click();
 
-        // Click Continue to submit
+        
         driver.findElement(By.xpath("//input[@value='Continue']")).click();
 
-        // Verify account creation
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//h1[text()='Your Account Has Been Created!']")));
         System.out.println("Account creation verified.");
 
-        // Click Continue to account page
-        driver.findElement(By.xpath("//a[text()='Continue']")).click();
-
-        // Navigate to 'Order History' under 'My Orders'
+        
+        driver.findElement(By.xpath("//a[text()='Continue']")).click();'
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.linkText("Order History")));
         driver.findElement(By.linkText("Order History")).click();
 
