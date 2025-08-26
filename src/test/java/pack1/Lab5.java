@@ -47,7 +47,7 @@ public class Lab5 {
         System.out.println("Account creation verified.");
 
         
-        driver.findElement(By.xpath("//a[text()='Continue']")).click();'
+        driver.findElement(By.xpath("//a[text()='Continue']")).click();
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.linkText("Order History")));
         driver.findElement(By.linkText("Order History")).click();
 

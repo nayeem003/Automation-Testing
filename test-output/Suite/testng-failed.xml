@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="lab8(failed)">
+    <classes>
+      <class name="pack1.Lab8_4TestNG">
+        <methods>
+          <include name="lab4Flow"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- pack1.Lab8_4TestNG -->
+      <class name="pack1.Lab8_3TestNG">
+        <methods>
+          <include name="lab4Flow"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- pack1.Lab8_3TestNG -->
+    </classes>
+  </test> <!-- lab8(failed) -->
+</suite> <!-- Failed suite [Suite] -->
