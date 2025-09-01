@@ -26,5 +26,12 @@
     </classes>
   </test>
 
-  
+  <test name="IETest">
+    <parameter name="browser" value="ie"/>
+    <classes>
+      <class name="pack1.Lab9_3TestNG"/>
+      <class name="pack1.Lab9_4TestNG"/>
+    </classes>
+  </test>
+
 </suite>

@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="pack1.Lab9_3TestNG">
+      <class name="pack1.REG_EndToEnd_03">
         <methods>
-          <include name="f"/>
-          <include name="beforeMethod"/>
-          <include name="afterMethod"/>
+          <include name="setup"/>
+          <include name="verifyPersistentCartBetweenSessions"/>
+          <include name="tearDown"/>
         </methods>
-      </class> <!-- pack1.Lab9_3TestNG -->
+      </class> <!-- pack1.REG_EndToEnd_03 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
